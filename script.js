@@ -28,33 +28,6 @@ if (header) {
   onScroll();
 }
 
-// ===== メニュータブ切り替え =====
-const menuTabs = document.querySelectorAll('.menu-tab');
-const menuLists = document.querySelectorAll('.menu-list');
-
-menuTabs.forEach((tab) => {
-  tab.addEventListener('click', () => {
-    const targetId = tab.dataset.target;
-
-    menuTabs.forEach((t) => {
-      t.classList.remove('is-active');
-      t.setAttribute('aria-selected', 'false');
-    });
-    tab.classList.add('is-active');
-    tab.setAttribute('aria-selected', 'true');
-
-    menuLists.forEach((list) => {
-      if (list.id === targetId) {
-        list.classList.add('is-active');
-        list.hidden = false;
-      } else {
-        list.classList.remove('is-active');
-        list.hidden = true;
-      }
-    });
-  });
-});
-
 // ===== 完了モーダル（予約・お問い合わせ共通） =====
 const reserveModal = document.getElementById('reserveModal');
 const modalClose = document.getElementById('modalClose');

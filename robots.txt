@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shokannno.github.io/consent-site/sitemap.xml
+Sitemap: https://consentwebksst.github.io/consent-site/sitemap.xml
