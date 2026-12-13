@@ -783,6 +783,12 @@ ul, dl { list-style: none; }
   color: var(--color-gray-light);
 }
 
+/* 掲載店ページ（サンプル表示） */
+.sample-title { margin-bottom: 12px; }
+.sample-note { color: var(--color-gray); font-size: 0.92rem; margin-bottom: 32px; }
+.salon-card.is-sample .salon-card-media img { filter: grayscale(35%); }
+.btn.is-disabled { opacity: .55; pointer-events: none; cursor: default; }
+
 /* 掲載店ページ（募集中） */
 .recruit-box {
   max-width: 760px;
