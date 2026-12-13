@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /documents/
 
 Sitemap: https://consentwebksst.github.io/consent-site/sitemap.xml
